@@ -1,0 +1,141 @@
+/* import Google font  */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,900&display=swap');
+
+/* removing default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+} */
+ body{
+    background-color: transparent;
+ }
+
+/* styling main container */
+.popupContainer {
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 5px;
+    border: 1px solid #ece9e9;
+}
+
+/*  ********** styling header section ************ */
+header {
+    padding: 30px 0;
+    text-align: center;
+}
+
+header .companyName {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .companyName img {
+    height: 35px;
+    width: 35px;
+    margin-right: 5px;
+}
+
+header .companyName span {
+    font-weight: 700;
+    font-size: 20px;
+}
+/* styling color picker button */
+header .colorPickBtn {
+    border: none;
+    padding: 5px 33px;
+    background-color: rgb(149 149 227);
+    font-weight: 600;
+    color: white;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+header .colorPickBtn:hover {
+    background-color: rgb(121, 121, 224);
+}
+
+header .colorPickBtn span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+header .colorPickBtn span img {
+    margin-right: 4px;
+}
+
+.divider {
+    width: 80%;
+    height: 2px;
+    background-color: black;
+    margin: 0 auto 12px auto;
+}
+
+/* *********** styling body of the extension ************* */
+/* body section display will be none if bodySection will contain .bodySectin class and .hideBody class (Both) */
+.bodySection.hideBody {
+    display: none;
+}
+
+.bodySection .titalSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+}
+
+.bodySection .titalSection .tital {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.bodySection .titalSection .clearBtn {
+    font-size: 14px;
+    color: blue;
+    cursor: pointer;
+}
+
+
+.bodySection .pickedColors {
+    padding: 12px 15px;
+}
+
+.bodySection .pickedColors ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3px 2px;
+}
+
+.pickedColors ul li {
+    width: calc(100%/3);
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.pickedColors ul li .colorBox {
+    display: inline-block;
+    height: 24px;
+    width: 24px;
+    background-color: yellow;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.pickedColors ul li .colorCode {
+    font-size: 15px;
+}

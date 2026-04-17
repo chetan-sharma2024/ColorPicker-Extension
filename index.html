@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- main container(popup) -->
+    <div class="popupContainer">
+        <!-- header which will contain extension name and picker button -->
+      <header>
+        <div class="companyName"> 
+            <img src="icons/company logo.png" alt="">
+           <span>Chrome Color Picker</span>
+        </div>
+        <button class="colorPickBtn"><span><img src="icons/dropp.svg" alt="">Pick Color</span></button>
+      </header>
+      <div class="divider"></div>
+
+      <!-- body of extension which will contain clear all buttton and all the colors(li) -->
+      <div class="bodySection hideBody">
+        <div class="titalSection">
+            <div class="tital">picked color</div>
+            <div class="clearBtn">Clear All</div>
+        </div>
+        <div class="pickedColors">
+            <!-- ul which will contain all the colors -->
+            <ul class="colorList">
+            </ul>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
